@@ -4993,44 +4993,6 @@ header {
   letter-spacing: 0.04em;
 }
 
-.developer-attribution {
-  display: grid;
-  justify-items: end;
-  gap: 0.18rem;
-  color: var(--muted-inverse);
-  font-size: 0.72rem;
-  letter-spacing: 0.03em;
-  text-align: right;
-}
-
-.developer-attribution a {
-  color: #d1b477;
-  font-weight: 650;
-  transition: color var(--transition), opacity var(--transition);
-}
-
-.developer-attribution a:hover,
-.developer-attribution a:focus-visible {
-  color: #ffffff;
-  text-decoration: underline;
-  text-underline-offset: 0.2em;
-}
-
-.developer-attribution small {
-  color: var(--text-muted);
-  font-size: 0.64rem;
-  letter-spacing: 0.02em;
-}
-
-:root[data-theme='light'] .developer-attribution a {
-  color: #8a6a31;
-}
-
-:root[data-theme='light'] .developer-attribution a:hover,
-:root[data-theme='light'] .developer-attribution a:focus-visible {
-  color: var(--accent);
-}
-
 @media (max-width: 1024px) {
   .hero-grid,
   .about-grid,

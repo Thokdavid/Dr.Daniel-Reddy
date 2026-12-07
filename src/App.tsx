@@ -1466,19 +1466,6 @@ function App() {
 
           <div className="footer-bottom">
             <span>© {new Date().getFullYear()} Dr. Daniel Reddy Thota. All rights reserved.</span>
-            <div className="developer-attribution" aria-label="Website developer attribution">
-              <span>Designed &amp; developed by </span>
-              <a
-                href="https://www.kueiyiee.tech/"
-                target="_blank"
-                rel="noopener noreferrer"
-                title="Kuei Poch Kuei — Full-Stack Developer"
-                aria-label="Visit Kuei Poch Kuei's professional website"
-              >
-                Kuei Poch Kuei
-              </a>
-              <small>Computer Science Student · Full-Stack Developer</small>
-            </div>
           </div>
         </div>
       </footer>
